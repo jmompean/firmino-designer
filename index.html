@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Firmino Designer — Edição de VSL e Criativos para Vendas Online</title>
+<meta name="description" content="Edição de vídeo pra quem vende online: VSLs, criativos de anúncio e cortes com padrão de entrega ágil e qualidade elite. Orçamento direto no WhatsApp.">
+<meta property="og:title" content="Firmino Designer — Edição de Vídeo pra Vendas Online">
+<meta property="og:description" content="VSLs, criativos e cortes com padrão elite de edição. Peça seu orçamento no WhatsApp.">
+<meta property="og:type" content="website">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+<!-- INFERIDO: sem endereço/telefone público confirmado além do WhatsApp informado -->
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Firmino Designer",
+  "url": "https://firminodesigner.example",
+  "description": "Edição de vídeo (VSL e criativos) para negócios que vendem online.",
+  "areaServed": "BR",
+  "sameAs": ["https://instagram.com/firminodesigner"]
+}
+</script>
+
+<style>
+  :root{
+    --bg: #0B0B0C;
+    --text: #F5F5F2;
+    --accent: #F2C94C;
+    --neutral: #8C8C87;
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+  }
+  h1,h2,h3,.font-display{font-family:'Sora', sans-serif;}
+
+  .btn-primary{
+    background:var(--accent);
+    color:#0B0B0C;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary:hover{transform: scale(1.03); box-shadow: 0 8px 30px -8px rgba(242,201,76,.5);}
+
+  .btn-ghost{
+    color:var(--text);
+    border:1px solid rgba(245,245,242,.25);
+    transition: border-color .15s ease, color .15s ease;
+  }
+  .btn-ghost:hover{border-color:var(--accent); color:var(--accent);}
+
+  .card{
+    border:1px solid rgba(245,245,242,.08);
+    background:rgba(245,245,242,.02);
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .card:hover{border-color: rgba(242,201,76,.35); transform: translateY(-2px);}
+
+  .fade-in{opacity:0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease;}
+  .fade-in.visible{opacity:1; transform: translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .fade-in{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  .placeholder-box{
+    background: repeating-linear-gradient(135deg, rgba(245,245,242,.04) 0 10px, rgba(245,245,242,.02) 10px 20px);
+    border:1px dashed rgba(245,245,242,.2);
+  }
+
+  details > summary{list-style:none; cursor:pointer;}
+  details > summary::-webkit-details-marker{display:none;}
+  details[open] .accordion-icon{transform: rotate(45deg);}
+  .accordion-icon{transition: transform .2s ease;}
+
+</style>
+</head>
+<body class="antialiased">
+
+<!-- ===================== HEADER ===================== -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0B0B0C]/85 backdrop-blur border-b border-white/5">
+  <div class="max-w-6xl mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2" aria-label="Firmino Designer, início">
+      <!-- LOGO REAL: imagem enviada pelo cliente, embutida em base64 -->
+      <img src="data:image/jpeg;base64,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" alt="Logotipo Firmino Designer" class="h-8 w-auto rounded" />
+      <span class="font-display font-bold text-lg tracking-tight">Firmino <span style="color:var(--accent)">Designer</span></span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm text-[var(--neutral)]">
+      <a href="#servicos" class="hover:text-[var(--text)] transition-colors">Serviços</a>
+      <a href="#portfolio" class="hover:text-[var(--text)] transition-colors">Portfólio</a>
+      <a href="#sobre" class="hover:text-[var(--text)] transition-colors">Sobre</a>
+      <a href="#faq" class="hover:text-[var(--text)] transition-colors">FAQ</a>
+    </nav>
+
+    <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo."
+       data-event="cta_header_whatsapp"
+       class="hidden sm:inline-block btn-primary rounded-lg px-4 py-2 text-sm font-semibold">
+      Falar no WhatsApp
+    </a>
+
+    <button id="menuBtn" class="md:hidden p-2" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 px-6 py-4 flex flex-col gap-4 text-sm bg-[#0B0B0C]">
+    <a href="#servicos" class="text-[var(--neutral)]">Serviços</a>
+    <a href="#portfolio" class="text-[var(--neutral)]">Portfólio</a>
+    <a href="#sobre" class="text-[var(--neutral)]">Sobre</a>
+    <a href="#faq" class="text-[var(--neutral)]">FAQ</a>
+    <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo."
+       data-event="cta_mobile_whatsapp" class="btn-primary rounded-lg px-4 py-2 text-center font-semibold">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="pt-40 pb-24 md:pt-48 md:pb-32 px-6 lg:px-12">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+    <div class="fade-in">
+      <p class="text-sm font-semibold tracking-wide" style="color:var(--accent)">EDIÇÃO DE VÍDEO PRA QUEM VENDE ONLINE</p>
+      <h1 class="font-display font-extrabold text-4xl md:text-5xl leading-[1.1] mt-4">
+        Edição que transforma vídeo em venda.
+      </h1>
+      <p class="text-[var(--neutral)] mt-5 text-lg max-w-md">
+        VSLs e criativos com o padrão que separa quem escala no digital de quem só posta vídeo.
+      </p>
+      <div class="flex flex-wrap gap-4 mt-8">
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Quero%20pedir%20um%20or%C3%A7amento%20de%20edi%C3%A7%C3%A3o."
+           data-event="cta_hero_primary" class="btn-primary rounded-lg px-6 py-3 font-semibold">Pedir orçamento</a>
+        <a href="#portfolio" data-event="cta_hero_secondary" class="btn-ghost rounded-lg px-6 py-3 font-semibold">Ver portfólio →</a>
+      </div>
+    </div>
+
+    <div class="fade-in flex items-center justify-center">
+      <div class="w-full aspect-[4/3] rounded-2xl placeholder-box flex items-center justify-center p-8" role="img" aria-label="[IMAGEM: reel de antes/depois de edição, tela dividida mostrando bruto vs. editado, no estilo do carrossel do Instagram]">
+        <!-- LOGO REAL: imagem enviada pelo cliente, embutida em base64. Trocar este bloco pelo print de antes/depois quando tiver -->
+        <img src="data:image/jpeg;base64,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" alt="Logotipo Firmino Designer" class="w-40 md:w-52 h-auto" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVIÇOS ===================== -->
+<section id="servicos" class="py-20 md:py-28 px-6 lg:px-12 border-t border-white/5">
+  <div class="max-w-6xl mx-auto">
+    <div class="fade-in max-w-xl">
+      <p class="text-sm font-semibold" style="color:var(--accent)">O QUE A GENTE FAZ</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Do roteiro ao corte final</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">🎬</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Edição de VSL</h3>
+        <p class="text-[var(--neutral)] text-sm mt-2">Vídeo de vendas com ritmo, gancho e estrutura pensados pra reter até o CTA.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20edi%C3%A7%C3%A3o%20de%20VSL." data-event="cta_service_vsl" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">📱</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Criativos para Anúncios</h3>
+        <p class="text-[var(--neutral)] text-sm mt-2">Reels e vídeos curtos pra Meta Ads e TikTok Ads, feitos pra parar o scroll.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20criativos%20para%20an%C3%BAncios." data-event="cta_service_criativos" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">✂️</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Cortes & Repurposing</h3>
+        <p class="text-[var(--neutral)] text-sm mt-2">Lives e podcasts virando clipes prontos pra Reels, Shorts e TikTok.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20cortes%20e%20repurposing." data-event="cta_service_cortes" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">🪄</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Motion & Elementos 3D</h3>
+        <p class="text-[var(--neutral)] text-sm mt-2">Animações e efeitos visuais que dão camada extra de atenção ao vídeo.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20motion%20e%20elementos%203D." data-event="cta_service_motion" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">🎨</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Color Grading</h3>
+        <p class="text-[var(--neutral)] text-sm mt-2">Tratamento de cor com padrão cinematográfico, sem perder naturalidade.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20color%20grading." data-event="cta_service_color" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+
+      <div class="fade-in card rounded-xl p-7">
+        <span class="text-2xl">📝</span>
+        <h3 class="font-display font-semibold text-lg mt-4">Roteirização de Corte</h3>
+        <!-- INFERIDO: revisar com cliente -->
+        <p class="text-[var(--neutral)] text-sm mt-2">Estrutura de gancho, retenção e CTA aplicada em cima do seu bruto.</p>
+        <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Tenho%20interesse%20em%20roteiriza%C3%A7%C3%A3o%20de%20corte." data-event="cta_service_roteiro" class="text-sm font-semibold mt-4 inline-block" style="color:var(--accent)">Pedir orçamento →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PORTFÓLIO ===================== -->
+<section id="portfolio" class="py-20 md:py-28 px-6 lg:px-12 border-t border-white/5">
+  <div class="max-w-6xl mx-auto">
+    <div class="fade-in max-w-xl">
+      <p class="text-sm font-semibold" style="color:var(--accent)">PORTFÓLIO</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Um pouco do que já saiu daqui</h2>
+      <p class="text-[var(--neutral)] mt-3 text-sm">Peça exemplos por nicho direto no WhatsApp — mandamos o que fizer mais sentido pro seu caso.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+      <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Quero%20ver%20exemplos%20de%20VSL%20editada." data-event="cta_portfolio_vsl" class="fade-in card rounded-xl aspect-[9/16] placeholder-box flex items-end p-4">
+        <span class="text-xs font-semibold" style="color:var(--accent)">[VÍDEO: exemplo de VSL editada]</span>
+      </a>
+      <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Quero%20ver%20exemplos%20de%20criativos%20de%20an%C3%BAncio." data-event="cta_portfolio_criativo" class="fade-in card rounded-xl aspect-[9/16] placeholder-box flex items-end p-4">
+        <span class="text-xs font-semibold" style="color:var(--accent)">[VÍDEO: criativo de anúncio Reels]</span>
+      </a>
+      <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Quero%20ver%20exemplos%20de%20corte%20de%20live%2Fpodcast." data-event="cta_portfolio_corte" class="fade-in card rounded-xl aspect-[9/16] placeholder-box flex items-end p-4">
+        <span class="text-xs font-semibold" style="color:var(--accent)">[VÍDEO: corte de live/podcast]</span>
+      </a>
+      <a href="https://wa.me/5585999650961?text=Ol%C3%A1!%20Quero%20ver%20exemplos%20de%20antes%20e%20depois." data-event="cta_portfolio_antesdepois" class="fade-in card rounded-xl aspect-[9/16] placeholder-box flex items-end p-4">
+        <span class="text-xs font-semibold" style="color:var(--accent)">[VÍDEO: antes e depois da edição]</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section id="sobre" class="py-20 md:py-28 px-6 lg:px-12 border-t border-white/5">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+    <div class="fade-in">
+      <p class="text-sm font-semibold" style="color:var(--accent)">QUEM SOMOS</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Por que negócios confiam na Firmino Designer</h2>
+      <p class="text-[var(--neutral)] mt-5">
+        A gente edita pensando em resultado, não só em estética. Cada corte, transição e ritmo é decisão a favor da retenção — e, no fim, da conversão.
+      </p>
+      <p class="text-[var(--neutral)] mt-4">
+        <!-- INFERIDO: revisar com cliente -->
+        Trabalhamos 100% online, com processo direto: você manda o bruto, a gente devolve o vídeo pronto pra publicar ou rodar em anúncio.
+      </p>
+      <div class="grid grid-cols-3 gap-4 mt-8 text-center">
+        <div class="border border-white/10 rounded-lg py-4 px-2">
+          <p class="text-sm font-semibold">Entrega ágil</p>
+        </div>
+        <div class="border border-white/10 rounded-lg py-4 px-2">
+          <p class="text-sm font-semibold">Padrão elite de edição</p>
+        </div>
+        <div class="border border-white/10 rounded-lg py-4 px-2">
+          <p class="text-sm font-semibold">Anos de estrada no digital</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="fade-in aspect-[4/3] rounded-2xl placeholder-box flex items-center justify-center p-8" role="img" aria-label="[IMAGEM: foto do editor no setup de trabalho, teclado e monitores, estilo dos posts do Instagram]">
+      <span class="text-xs text-[var(--neutral)] text-center">[IMAGEM: setup de edição — trocar por foto real do time]</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="py-20 md:py-28 px-6 lg:px-12 border-t border-white/5">
+  <div class="max-w-3xl mx-auto">
+    <div class="fade-in">
+      <p class="text-sm font-semibold" style="color:var(--accent)">DÚVIDAS FREQUENTES</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-3">Perguntas antes de fechar</h2>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3">
+      <details class="fade-in card rounded-xl p-5">
+        <summary class="flex items-center justify-between font-semibold">
+          Quanto custa a edição de um vídeo?
+          <span class="accordion-icon text-xl" style="color:var(--accent)">+</span>
+        </summary>
+        <p class="text-[var(--neutral)] text-sm mt-3">
+          <!-- INFERIDO: revisar com cliente -->
+          Varia conforme o tipo de vídeo (VSL, criativo ou corte) e a complexidade. Manda os detalhes no WhatsApp que a gente monta o orçamento certo.
+        </p>
+      </details>
+
+      <details class="fade-in card rounded-xl p-5">
+        <summary class="flex items-center justify-between font-semibold">
+          Qual o prazo de entrega?
+          <span class="accordion-icon text-xl" style="color:var(--accent)">+</span>
+        </summary>
+        <p class="text-[var(--neutral)] text-sm mt-3">
+          <!-- INFERIDO: revisar com cliente -->
+          Prazo combinado antes de começar, de acordo com a demanda do momento e o volume de vídeo. A gente avisa com antecedência se algo mudar.
+        </p>
+      </details>
+
+      <details class="fade-in card rounded-xl p-5">
+        <summary class="flex items-center justify-between font-semibold">
+          Vocês editam pra qualquer nicho?
+          <span class="accordion-icon text-xl" style="color:var(--accent)">+</span>
+        </summary>
+        <p class="text-[var(--neutral)] text-sm mt-3">
+          Sim. Já rodamos vídeo pra vários mercados diferentes — manda seu nicho que a gente te mostra referência parecida.
+        </p>
+      </details>
+
+      <details class="fade-in card rounded-xl p-5">
+        <summary class="flex items-center justify-between font-semibold">
+          Preciso mandar o roteiro pronto?
+          <span class="accordion-icon text-xl" style="color:var(--accent)">+</span>
+        </summary>
+        <p class="text-[var(--neutral)] text-sm mt-3">
+          Não necessariamente. Se você já tem roteiro, a gente segue ele. Se não tiver, ajudamos a estruturar o corte em cima do material bruto.
+        </p>
+      </details>
+
+      <details class="fade-in card rounded-xl p-5">
+        <summary class="flex items-center justify-between font-semibold">
+          Como funciona o pagamento?
+          <span class="accordion-icon text-xl" style="color:var(--accent)">+</span>
+        </summary>
+        <p class="text-[var(--neutral)] text-sm mt-3">
+          <!-- INFERIDO: revisar com cliente -->
+          Combinado direto no orçamento, pelo WhatsApp, antes de começar o serviço.
+        </p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section id="contato" class="py-20 md:py-28 px-6 lg:px-12" style="background:var(--accent); color:#0B0B0C;">
+  <div class="max-w-4xl mx-auto text-center fade-in">
+    <h2 class="font-display font-extrabold text-3xl md:text-4xl">Bora colocar seu vídeo pra vender?</h2>
+    <p class="mt-3 text-sm md:text-base opacity-80">Manda o que você precisa e recebe seu orçamento direto no WhatsApp.</p>
+    <a href="https://wa.me/5585999650961?text=Ol%C3%A1%2C%20vamos%20conversar%3F"
+       data-event="cta_contact_whatsapp"
+       class="inline-block mt-8 bg-[#0B0B0C] text-white rounded-lg px-8 py-4 font-semibold hover:scale-[1.03] transition-transform">
+      Falar no WhatsApp
+    </a>
+
+    <div class="grid sm:grid-cols-2 gap-4 mt-10 text-sm max-w-md mx-auto">
+      <div class="bg-black/5 rounded-lg py-3 px-4">
+        <p class="font-semibold">Atendimento</p>
+        <p>Digital, 24h</p>
+      </div>
+      <div class="bg-black/5 rounded-lg py-3 px-4">
+        <p class="font-semibold">Instagram</p>
+        <p>@firminodesigner</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="py-14 px-6 lg:px-12 border-t border-white/5">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-sm">
+    <div>
+      <span class="font-display font-bold text-lg">Firmino <span style="color:var(--accent)">Designer</span></span>
+      <p class="text-[var(--neutral)] mt-2">Edição de vídeo pra quem vende online.</p>
+    </div>
+    <div>
+      <p class="font-semibold mb-2">Navegação</p>
+      <ul class="text-[var(--neutral)] space-y-1">
+        <li><a href="#servicos" class="hover:text-[var(--text)]">Serviços</a></li>
+        <li><a href="#portfolio" class="hover:text-[var(--text)]">Portfólio</a></li>
+        <li><a href="#sobre" class="hover:text-[var(--text)]">Sobre</a></li>
+        <li><a href="#faq" class="hover:text-[var(--text)]">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold mb-2">Contato</p>
+      <ul class="text-[var(--neutral)] space-y-1">
+        <li>WhatsApp: (85) 99965-0961</li>
+        <li>@firminodesigner</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row justify-between text-xs text-[var(--neutral)] gap-2">
+    <span id="year-copy"></span>
+    <span>Site desenvolvido com cuidado.</span>
+  </div>
+</footer>
+
+<script>
+  // Menu mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+
+  // Copyright dinâmico
+  document.getElementById('year-copy').textContent = '© ' + new Date().getFullYear() + ' Firmino Designer';
+
+  // Fade-in ao scroll
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+  }
+</script>
+
+</body>
+</html>
